@@ -1,0 +1,48 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bin/
+obj/
+Generated\ Files/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.DotSettings.user
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Rider
+*.sln.iml
+
+# EF Core migrations snapshot (keep, but ignore local diagnostic)
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets
+secrets.json
+appsettings.Local.json
+appsettings.Production.json
+*.pfx
